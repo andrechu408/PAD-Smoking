@@ -1,0 +1,4 @@
+,n_variants,lambda_GC,n_p<5e-8
+Ever-smokers,9392319,1.042,131
+Never-smokers,7491588,1.011,0
+Interaction (p_int),7486514,1.001,0
