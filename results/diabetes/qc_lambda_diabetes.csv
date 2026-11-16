@@ -1,0 +1,4 @@
+,n_variants,lambda_GC,n_p<5e-8
+Diabetes,9404499,0.995,1
+No diabetes,7559439,1.044,31
+Interaction (p_int),7415081,0.985,0

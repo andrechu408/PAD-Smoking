@@ -1,0 +1,5 @@
+lead_snp,chr,bp,p_discovery,n_variants,lead_has_LD_info,discovered_in
+rs116405693,4,91588354,2.54e-09,1,True,Diabetes
+rs931794,15,78826180,3.73e-10,27,True,No diabetes
+rs10774624,12,111833788,2.28e-09,3,True,No diabetes
+rs2107595,7,19049388,3.62e-08,1,True,No diabetes

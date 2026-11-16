@@ -1,0 +1,5 @@
+lead_snp,chr,bp,p_smoker,n_variants,joined_by_LD,joined_by_distance,lead_has_LD_info,locus
+rs10757272,9,22088260,1.11e-13,57,56,0,True,3
+rs10455872,6,161010118,7.07e-11,3,2,0,True,2
+rs12910984,15,78891627,9.32e-10,70,69,0,True,4
+rs200841208,6,32537884,3.62e-08,1,0,0,True,1

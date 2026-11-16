@@ -1,0 +1,7 @@
+snp,chr,or_smoker,p_smoker,or_nonsmoker,p_nonsmoker,p_int,chr_mvp,bp_b38,p_mvp,abs_beta_mvp,se_mvp,coded_allele_mvp,n_mvp,MVP_result,note
+rs12910984,15,0.870356,9.32e-10,1.037812,0.305694,3.88e-05,15.0,78599284.0,5.164e-07,0.0515,0.0102,A,243060.0,supportive (p<1e-4),lead SNP
+rs200841208,6,1.351713,3.62e-08,0.951171,0.5266,0.000258,,,,,,,,not in MVP top results,lead SNP
+rs10757272,9,1.153109,1.11e-13,1.040782,0.194775,0.004769,9.0,22088260.0,7.835000000000001e-26,0.0976,0.0093,T,243060.0,replicates (p<5e-8),lead SNP
+rs10455872,6,0.77081,7.07e-11,0.891244,0.064096,0.049436,6.0,160589085.0,2.9340000000000004e-26,0.1922,0.0181,A,243060.0,replicates (p<5e-8),lead SNP
+rs1051730,15,0.891157,1.08e-08,0.975413,0.442591,0.01796,15.0,78601996.0,3.79e-06,0.0456,0.0099,A,243060.0,supportive (p<1e-4),CHRNA3 (classic smoking-quantity variant)
+rs16969968,15,0.894878,6.37e-08,0.985082,0.650784,0.013898,15.0,78590582.0,1.081e-06,0.0492,0.0101,A,243060.0,supportive (p<1e-4),CHRNA5 D398N (classic smoking-quantity variant)
