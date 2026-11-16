@@ -1,5 +1,6 @@
 Data/*.txt.gz
 Data/*.tar.gz
+Data/phs*.txt
 results/cache/
 .ipynb_checkpoints/
 .DS_Store

@@ -14,7 +14,18 @@ This bioinformatics project reanalyzes GWAS summary statistics to validate the g
 * **Interaction test** (z-test on log ORs, cross-checked against the published `p_int`, r = 0.99): no variant is genome-wide significant for interaction (min p_int = 3.6×10⁻⁷).
   At the 4 lead SNPs (Bonferroni α = 0.0125), the **CHRNA3/5 locus shows the strongest interaction** (ROR 0.84, p_int = 3.9×10⁻⁵). *LPA* does not pass (p_int = 0.049).
 * **GTEx v8:** the PAD risk allele at rs12910984 raises *CHRNA5/CHRNA3* expression in brain reward regions (nucleus accumbens, caudate), consistent with a nicotine-behavior mechanism.
+* **Regional plots** of 15q25 and *LPA*, ever- vs never-smokers (`figures/regional_*.png`).
+* **Replication in MVP** (243k veterans): 9p21 and *LPA* replicate (p ≈ 10⁻²⁶). 15q25 is supportive (p = 5×10⁻⁷), consistent with dilution by non-smokers.
+* **GWAS Catalog:** proxies (r² = 1) of the 15q25 lead are top hits for cigarettes per day (p = 4×10⁻¹⁶⁷), nicotine dependence, lung cancer and COPD.
 * Outputs: `results/*.csv` (tables) and `figures/*.png` (plots). API responses are cached in `results/cache/` (git-ignored).
+
+---
+
+## Phase 3: Diabetes Interaction (`Diabetes_Interaction.ipynb`)
+* The same workflow, stratified by type 2 diabetes. Note that this file codes missing values as **−9**, which the notebook handles.
+* No genome-wide significant interaction after the NEFF ≥ 4000 filter. Three loci (15q25, *HDAC9*, *SH2B3*) are significant only in non-diabetics. A low-frequency chr4 variant is tentative.
+* **Specificity check:** the 4 smoking leads are *not* modified by diabetes (p_int 0.14–0.80).
+* Outputs: `results/diabetes/` and `figures/diabetes/`.
 
 ---
 
@@ -40,12 +51,15 @@ Figshare provides a single 1.8 GB tarball ([PAD meta-analysis, van Zuydam et al.
 ```bash
 curl -L -o pad.vanzuydametal.2020.tar.gz https://ndownloader.figshare.com/files/24085532
 tar -xzf pad.vanzuydametal.2020.tar.gz final_meta/pad_eversmoker.txt.gz final_meta/pad_neversmoker.txt.gz \
-    final_meta/pad_eversmokervsneversmoker.txt.gz final_meta/pad_primary.txt.gz
+    final_meta/pad_eversmokervsneversmoker.txt.gz final_meta/pad_primary.txt.gz \
+    final_meta/pad_diabetes.txt.gz final_meta/pad_nodiabetes.txt.gz final_meta/pad_diabetesvsnodiabetes.txt.gz
 mv final_meta/*.txt.gz Data/      # keep them gzipped; pandas reads .gz directly
 ```
 *Note:* in a synced folder (Google Drive, OneDrive) the data (~1 GB, plus the 1.7 GB tarball if kept) will sync too.
+**MVP replication file:** download dbGaP analysis **pha004826** (study phs001672, "PAD_Trans") from the dbGaP Analysis Browser and save it as `Data/phs001672.pha004826.txt`.
+
 A `.gitignore` already prevents these files from being pushed.
 
 ### 4. Run the notebooks
-Open `Data_Exploration.ipynb` (Phase 1), then `Phase2_Analysis.ipynb` (Phase 2) in JupyterLab using the `pad_gwas_v2` environment, and choose **Restart & Run All**.
+Open `Data_Exploration.ipynb` (Phase 1), `Phase2_Analysis.ipynb` (Phase 2), then `Diabetes_Interaction.ipynb` (Phase 3) in JupyterLab using the `pad_gwas_v2` environment, and choose **Restart & Run All**.
 Phase 2 needs internet access the first time it runs (Ensembl and GTEx APIs). After that it works from the cache.
